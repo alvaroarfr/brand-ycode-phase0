@@ -1,7 +1,7 @@
 {
   "version": 2,
   "name": "ycode",
-  "buildCommand": "NODE_OPTIONS=--conditions=react-server npm run migrate:latest && npm run build",
+  "buildCommand": "SUPABASE_DB_PASSWORD= npm run build",
   "outputDirectory": ".next",
   "installCommand": "npm install",
   "framework": "nextjs",
